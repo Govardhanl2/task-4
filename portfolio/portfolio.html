@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="portfolio.css">
+    <title>Document</title>
+</head>
+<body>
+        <header>
+            <span>Creative Developer</span>
+
+            <nav>
+                <a href="#connect">Connect</a>
+                <a href="#showcase">Showcase</a>
+                <a href="#expertise">Expertise</a>
+                <a href="#hero">Overview</a>
+            </nav>
+
+            <div class="toggle-symbols">
+                <button class="symbol-btn" data-toggle="modal-connect" title="Contact Us">
+                    <span class="symbol">✉</span>
+                </button>
+                <button class="symbol-btn" data-toggle="modal-works" title="Featured Works">
+                    <span class="symbol">◆</span>
+                </button>
+            </div>
+        </header>
+
+        <section id="connect">
+            <div class="hero-section">
+                <div class="hero-content">
+                    <span id="name">Goverdhan Reddy</span>
+                    <div class="pattern-line"></div>
+                    <span class="tagline">Full Stack Web Developer</span>
+                    <div class="pattern-dots"></div>
+                    <span class="description">Building <span class="italic-text">Modern Digital</span> Solutions</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modal: Get In Touch -->
+        <div id="modal-connect" class="modal-overlay">
+            <div class="modal-content">
+                <button class="modal-close">✕</button>
+                <h2>Contact Us</h2>
+                <form class="inquiry-form">
+                    <div class="form-row">
+                        <input type="text" placeholder="Full Name" required>
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <textarea placeholder="Project Details..." rows="6" required></textarea>
+                    <button type="submit" class="submit-btn">Drop a Message</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Modal: Featured Works -->
+        <div id="modal-works" class="modal-overlay">
+            <div class="modal-content modal-works-content">
+                <button class="modal-close">✕</button>
+                <h2>Featured Work</h2>
+                <div class="work-grid">
+                    <article class="work-item">
+                        <figure class="work-visual">
+                            <img src="../assets/task.png" alt="Task Management System" width="380px" height="200px" style="object-fit: cover; object-position: center;">
+                        </figure>
+                        <div class="work-details">
+                            <h4>Task Management System</h4>
+                            <p>Efficient task management solution with persistent local storage, enabling users to add, remove, and track task completion seamlessly.</p>
+                            <div class="action-links">
+                                <span id="to-do" class="demo-link">View Project</span>
+                            </div>
+                        </div>
+                    </article>
+        
+                    <article class="work-item">
+                        <figure class="work-visual">
+                            <img src="../assets/product.png" alt="E-Commerce Platform" width="auto" height="200px" style="object-fit: cover; object-position: center;">
+                        </figure>
+                        <div class="work-details">
+                            <h4>E-Commerce Platform</h4>
+                            <p>Dynamic product showcase with intelligent filtering by category and real-time sorting capabilities for enhanced user experience.</p>
+                            <div class="action-links">
+                                <span id="product-list" class="demo-link">View Project</span>
+                            </div>
+                        </div>
+                    </article>
+        
+                    <article class="work-item">
+                        <figure class="work-visual">
+                            <img src="../assets/task3.png" alt="Multi-Purpose Web App" width="400px" height="200px" style="object-fit: cover; object-position: center;">
+                        </figure>
+                        <div class="work-details">
+                            <h4>Multi-Purpose Web Application</h4>
+                            <p>Versatile web application combining quiz mechanics, image carousel navigation, and weather integration for diverse functionality.</p>
+                            <div class="action-links">
+                                <span id="three-applications" class="demo-link">View Project</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+
+        <section id="expertise">
+            <div class="expertise-container">
+                <div class="expertise-text">
+                    <h3>Professional Overview</h3>
+                    <p>Passionate about crafting elegant solutions to complex problems. Specializing in responsive web design and interactive user experiences. Committed to continuous learning and delivering high-quality code that makes a difference.
+                    </p>
+                </div>
+                <div class="tech-stack">
+                    <h3>Technology Stack</h3>
+                    <div class="skills-grid">
+                        <span class="skill-badge">HTML5</span>
+                        <span class="skill-badge">CSS3</span>
+                        <span class="skill-badge">JavaScript</span>
+                        <span class="skill-badge">Python</span>
+                        <span class="skill-badge">Java</span>
+                        <span class="skill-badge">React</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <footer>
+            <p>&copy; 2025 Creative Developer. All rights reserved.</p>
+        </footer>
+
+    <script src="portfolio.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apex Store - Product Listing</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="productFilter.css">
+</head>
+
+<body>
+
+    <header>
+        <span>Apex Store.</span>
+        <nav>
+            <button class="active">Shop</button>
+            <button>Cart(<span id="cart-count">0</span>)</button>
+        </nav>
+    </header>
+
+    <div class="marketplace-wrapper" id="marketplace-wrapper">
+        <aside class="refinement-panel">
+            <div class="refinement-block">
+                <h3>Discover</h3>
+                <input type="text" id="discovery-input" placeholder="Find items...">
+            </div>
+
+            <div class="refinement-block">
+                <h3>Product Type</h3>
+                <label><input type="checkbox" value="Laptop" class="type-selector">Computing Devices</label>
+                <label><input type="checkbox" value="Mobile" class="type-selector">Mobile Devices</label>
+                <label><input type="checkbox" value="Accessories" class="type-selector">Add-ons</label>
+            </div>
+
+            <div class="refinement-block">
+                <h3>Budget Range (&#8377;)</h3>
+                <div class="budget-control">
+                    <input type="range" id="budget-slider"  min="0" max="100000" step="1000" value="100000">
+                    <p>Maximum: &#8377;<span id="budget-display">1,00,000</span></p>
+                </div>
+            </div>
+        </aside>
+
+        <section class="catalog-area">
+            <div class="toolbar">
+                <span id="inventory-count">Showing all items</span>
+                <select id="arrangement-select">
+                    <option value="default">Arrange by: Default</option>
+                    <option value="low-high">Cost: Low to High</option>
+                    <option value="high-low">Cost: High to Low</option>
+                    <option value="rating">Reviews: Top First</option>
+                </select>
+            </div>
+
+            <div id="item-showcase" class="catalog-grid"></div>
+
+        </section>
+    </div>
+
+    <script src="productFilter.js"></script>
+    
+</body>
+
+</html>
